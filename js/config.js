@@ -5,5 +5,5 @@
    (Deploy → New deployment). Update biasa (Manage deployments → New version) tidak mengubah URL.
    ===================================================================== */
 window.APP_CONFIG = {
-  GAS_URL: 'https://script.google.com/macros/s/AKfycbzskr3TwsLmGOxDwwsVJkTAKwKsFlEEFtnNAIgnE4ylpEZABXe6pKR0ELNKnCx2e_5f/exec'
+  GAS_URL: 'https://script.google.com/macros/s/AKfycbxaS0e1D2YRIXKD3TrOQ-lHEPC1DzmkvVHk756ntYsZlr7J9DRsIBpSo9UdP2uhjI5h/exec'
 };
